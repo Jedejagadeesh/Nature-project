@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Nature-project/static/css/main.8caa59bb.css",
-    "main.js": "/Nature-project/static/js/main.683813cd.js",
+    "main.js": "/Nature-project/static/js/main.f309e226.js",
     "index.html": "/Nature-project/index.html",
     "main.8caa59bb.css.map": "/Nature-project/static/css/main.8caa59bb.css.map",
-    "main.683813cd.js.map": "/Nature-project/static/js/main.683813cd.js.map"
+    "main.f309e226.js.map": "/Nature-project/static/js/main.f309e226.js.map"
   },
   "entrypoints": [
     "static/css/main.8caa59bb.css",
-    "static/js/main.683813cd.js"
+    "static/js/main.f309e226.js"
   ]
 }
